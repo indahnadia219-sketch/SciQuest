@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/bos_ungu.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/b1.png" id="2_idle_1"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/b2.png" id="3_idle_2"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/b3.png" id="4_idle_3"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/b4.png" id="5_idle_4"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/b5.png" id="6_idle_5"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 1.png" id="7_attack_1"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 2.png" id="8_attack_2"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 3.png" id="9_attack_3"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 4.png" id="10_attack_4"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 5.png" id="11_attack_5"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 6.png" id="12_attack_6"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 7.png" id="13_attack_7"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 8.png" id="14_attack_8"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 9.png" id="15_attack_9"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 10.png" id="16_attack_10"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 11.png" id="17_attack_11"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 12.png" id="18_attack_12"]
+[ext_resource type="Texture2D" path="res://aset/bos_ungu/ungu 13.png" id="19_attack_13"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bos_ungu"]
+animations = [{
+"frames": [{"duration": 1.0, "texture": ExtResource("2_idle_1")}, {"duration": 1.0, "texture": ExtResource("3_idle_2")}, {"duration": 1.0, "texture": ExtResource("4_idle_3")}, {"duration": 1.0, "texture": ExtResource("5_idle_4")}, {"duration": 1.0, "texture": ExtResource("6_idle_5")}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{"duration": 1.0, "texture": ExtResource("7_attack_1")}, {"duration": 1.0, "texture": ExtResource("8_attack_2")}, {"duration": 1.0, "texture": ExtResource("9_attack_3")}, {"duration": 1.0, "texture": ExtResource("10_attack_4")}, {"duration": 1.0, "texture": ExtResource("11_attack_5")}, {"duration": 1.0, "texture": ExtResource("12_attack_6")}, {"duration": 1.0, "texture": ExtResource("13_attack_7")}, {"duration": 1.0, "texture": ExtResource("14_attack_8")}, {"duration": 1.0, "texture": ExtResource("15_attack_9")}, {"duration": 1.0, "texture": ExtResource("16_attack_10")}, {"duration": 1.0, "texture": ExtResource("17_attack_11")}, {"duration": 1.0, "texture": ExtResource("18_attack_12")}, {"duration": 1.0, "texture": ExtResource("19_attack_13")}],
+"loop": false,
+"name": &"serang",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bos_ungu"]
+size = Vector2(74, 106)
+
+[node name="BosUngu" type="CharacterBody2D"]
+script = ExtResource("1_script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+sprite_frames = SubResource("SpriteFrames_bos_ungu")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_bos_ungu")
