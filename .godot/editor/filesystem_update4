@@ -1,0 +1,6 @@
+res://scenes/skor akhir.tscn
+res://scenes/level1.tscn
+res://scenes/level_2.tscn
+res://scenes/level_3.tscn
+res://scripts/game_progress.gd
+res://scripts/level_base.gd

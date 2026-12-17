@@ -1,0 +1,64 @@
+78098b89c88a74ebe8c20117b8754620
+::res://::1797486870
+icon.svg::CompressedTexture2D::7482863213849455248::1796879776::1796879797::1::::<><><>0<>0<>e5ad29500ab3dfa674cf1da551f6eb7e<>res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex::
+::res://aset/::1797402626
+::res://aset/latar/::1797308936
+background tampilan utama.jpg.jpeg::CompressedTexture2D::4703644068528170171::1796953104::1797308936::1::::<><><>0<>0<>b550cc2bf0b5960b637171b4c962bd6d<>res://.godot/imported/background tampilan utama.jpg.jpeg-7162514a558ddfc23f6533fcb162ab5a.ctex::
+LEVEL 1.png::CompressedTexture2D::1352070364365585616::1796952217::1797306640::1::::<><><>0<>0<>fa14047267e43cf3f31186d1eb2ff256<>res://.godot/imported/LEVEL 1.png-67ae4159735bc40f1c14519be8ed088f.ctex::
+level 2.png::CompressedTexture2D::6086661385821193191::1797230348::1797306640::1::::<><><>0<>0<>9ebf28710c4386c7387cd4f50b1060ca<>res://.godot/imported/level 2.png-488f23cb94391317822f5fdc5de01933.ctex::
+level 3.png::CompressedTexture2D::7888629475976094391::1797235201::1797306640::1::::<><><>0<>0<>aafae92f766be430116532a2d55eea15<>res://.godot/imported/level 3.png-d113fc78ab74b311d79362c62a8247e0.ctex::
+::res://aset/properti/::1797309549
+drum.png::CompressedTexture2D::8393204447257836433::1797235531::1797309549::1::::<><><>0<>0<>b86e68b8339af32e7f32298ee356b0bf<>res://.godot/imported/drum.png-abfa9af6ba050d42ef8c2ec5e9b33a73.ctex::
+gerigi.png::CompressedTexture2D::2384616727290024318::1796969655::1797308938::1::::<><><>0<>0<>310686cdbe79fe54c44de8a32abfb868<>res://.godot/imported/gerigi.png-72cd2faf9f0f46df6dba37b1a90044fa.ctex::
+jamur.png::CompressedTexture2D::4260846123236195894::1796969823::1797308938::1::::<><><>0<>0<>31f787f560d7c52402c587605736615e<>res://.godot/imported/jamur.png-4497cf1ca9df670815a269ceee760ce1.ctex::
+pager.png::CompressedTexture2D::589773924397102627::1796969448::1797308937::1::::<><><>0<>0<>bb200ce1a5d633b80df1bd9efdf8cfcf<>res://.godot/imported/pager.png-c1e21df8456b4b271719d68b9d7a130c.ctex::
+palang.png::CompressedTexture2D::1897235584501838762::1796968974::1797308937::1::::<><><>0<>0<>144a21adcea73a7b840b376545844c17<>res://.godot/imported/palang.png-55625a6498de4f740a52f5935c1d576c.ctex::
+::res://aset/ui/::1797482110
+back.png::CompressedTexture2D::5291487921941774214::1796957080::1797308937::1::::<><><>0<>0<>5a9dce4b6209283661b2154b97851438<>res://.godot/imported/back.png-da72426f7498509f7e698458c9021814.ctex::
+gembok.png::CompressedTexture2D::806858724644565412::1797361059::1797361230::1::::<><><>0<>0<>59160b47a9cd2442bfba1a92bc587c7d<>res://.godot/imported/gembok.png-68ca9724afdb808f67bd07f79538fa4b.ctex::
+gerigi point.png::CompressedTexture2D::233447328359119505::1796968160::1797308937::1::::<><><>0<>0<>7876dbc84c325da46da2b826c20033e2<>res://.godot/imported/gerigi point.png-7de84a2696244ee0ca9109dff1dd4008.ctex::
+hud.png::CompressedTexture2D::2802802774303980895::1796967976::1797308937::1::::<><><>0<>0<>ad46048c5505ca5e1a70e4647bf89758<>res://.godot/imported/hud.png-2cc179ba040e7c0cfd4f3bb75981bda7.ctex::
+judul.png::CompressedTexture2D::5218835256477657953::1796953604::1797308937::1::::<><><>0<>0<>4d0d6dd133a38f8fac41eee1e14364a6<>res://.godot/imported/judul.png-bcee558614c4af9225eb6198e176cb96.ctex::
+keluar.png::CompressedTexture2D::1617973274304475698::1796954358::1797308937::1::::<><><>0<>0<>53e608113ff5db6acb7ab8a45d90e21e<>res://.godot/imported/keluar.png-2b7758d1c6a60cd3c3dcc2e68ed26f07.ctex::
+kembali.png::CompressedTexture2D::6590743019398577730::1796968485::1797308937::1::::<><><>0<>0<>bc5bbb87c0472f6af294087c3434ea2d<>res://.godot/imported/kembali.png-e9039ba3ff8da43898eff9d8ea538f41.ctex::
+lanjut.png::CompressedTexture2D::900295018256194195::1796968782::1797308937::1::::<><><>0<>0<>a63c7aa223fc763ef5f34d5128bfc0c5<>res://.godot/imported/lanjut.png-c0c685d46b9cd44b0080761b35d960f0.ctex::
+level.png::CompressedTexture2D::807045066530014936::1796954913::1797308937::1::::<><><>0<>0<>41d676093ec9a1417ca3d01cd7984886<>res://.godot/imported/level.png-dd2ff79b13275f31725b3002e9ed66f2.ctex::
+mulai.png::CompressedTexture2D::925275686713479007::1796953462::1797308937::1::::<><><>0<>0<>ace9de02de07315fd5debec503014b81<>res://.godot/imported/mulai.png-5759c435b42a186a551ac6ab89859c6a.ctex::
+panah.png::CompressedTexture2D::770561009861089226::1797348010::1797348060::1::::<><><>0<>0<>802c8d117684e9b04fb3f8aa4d8b962b<>res://.godot/imported/panah.png-6491188ffe5fd0106d1ce4061dd76573.ctex::
+pengaturan.png::CompressedTexture2D::390953081390161532::1796954281::1797308936::1::::<><><>0<>0<>5ffddc5995067661a187c65dce50f1dc<>res://.godot/imported/pengaturan.png-46bbaaf56933aa023705c3776d8995ff.ctex::
+pertanyaan2.png::CompressedTexture2D::1661589876887942049::1797342682::1797342756::1::::<><><>0<>0<>2748bc7f719643122350146787729176<>res://.godot/imported/pertanyaan2.png-5970575e094989b4ab1c5a873279b943.ctex::
+pertanyaan3.png::CompressedTexture2D::3561829664357923090::1797343347::1797343405::1::::<><><>0<>0<>37a073aa2e53836f668e3bc6db4831d2<>res://.godot/imported/pertanyaan3.png-332c49781c503d9e4a08453e14fb220a.ctex::
+pertanyaan 1.png::CompressedTexture2D::6878815768636302331::1797340762::1797341209::1::::<><><>0<>0<>dcbcf5256bc652e8b1661d6d8b260552<>res://.godot/imported/pertanyaan 1.png-0d8d133e3349a0c0db0f8be38910df6c.ctex::
+petunjuk2.png::CompressedTexture2D::6135980903163829326::1796956522::1797308936::1::::<><><>0<>0<>f83696bf037a772a6942e1a840684546<>res://.godot/imported/petunjuk2.png-d5259824d314d0c3f751b6a48e1a5a2f.ctex::
+petunjuk.png::CompressedTexture2D::1419364617196869091::1796954606::1797308936::1::::<><><>0<>0<>c60c6ca6557f1cf02434e79f5e33de96<>res://.godot/imported/petunjuk.png-e297b0a4e2c50165f038acde2d4b640b.ctex::
+play.png::CompressedTexture2D::2300157956378979920::1797351859::1797351905::1::::<><><>0<>0<>14616bd5eaa8bcae1d99362efa2bdd28<>res://.godot/imported/play.png-97d9f54c234f9fc41047b5c788a49a81.ctex::
+suara 2.png::CompressedTexture2D::1252499061788744355::1797354241::1797354581::1::::<><><>0<>0<>b85d284671e1fe20d0ac755b4ceb26e2<>res://.godot/imported/suara 2.png-cea71ce79c72f34637085666d605003b.ctex::
+suara.png::CompressedTexture2D::731092055455327431::1797349056::1797349900::1::::<><><>0<>0<>64e105a2afd91dc5e7d2d9a9b6536996<>res://.godot/imported/suara.png-06399d8523ca889c4cbe78ee4669050f.ctex::
+tabel skor2.png::CompressedTexture2D::8999932649886405037::1797482051::1797482110::1::::<><><>0<>0<>2ded12deb46a293a6ec96c8d8b5a9d4b<>res://.godot/imported/tabel skor2.png-bda4d5f0d577aa90fd8a97ca5249a31a.ctex::
+tabel skor3.png::CompressedTexture2D::8523597021412125539::1797481821::1797482062::1::::<><><>0<>0<>92019b725ca9e607e7661c1910630179<>res://.godot/imported/tabel skor3.png-d7eb904d0e76b3c3ac238358385034d0.ctex::
+tabel skor.png::CompressedTexture2D::1555451809817380990::1797340355::1797340428::1::::<><><>0<>0<>67d6cfe411355571593983b6fe75e203<>res://.godot/imported/tabel skor.png-e59eed211522b7418ccd65b76b5aac6b.ctex::
+tentang game.png::CompressedTexture2D::5525768234004858638::1797347217::1797347292::1::::<><><>0<>0<>5cde59326575a401c8ce032abd2ef621<>res://.godot/imported/tentang game.png-19cb5325ac3b2ebb0e902836a9441bc9.ctex::
+::res://scenes/::1797487806
+level1.tscn::PackedScene::1687663755843076823::1797487770::0::1::::<><><>0<>0<><>::uid://ti7nv8dl785a::::res://aset/latar/LEVEL 1.png<>uid://bf6x0tsnrcvnr::::res://aset/ui/hud.png<>uid://dlc3w7v0mw2t::::res://aset/ui/gerigi point.png<>uid://c05utsip46h1k::::res://aset/ui/kembali.png<>uid://m3dyy5mdi1nb::::res://aset/ui/lanjut.png<>uid://2bbgs8ib1qjy::::res://aset/properti/palang.png<>uid://inxqw4odu7gh::::res://aset/properti/pager.png<>uid://88ej3g345ppe::::res://aset/properti/gerigi.png<>uid://b1x8rpgffgym5::::res://aset/properti/jamur.png<>uid://c86ymwrpu76gn::::res://scripts/level_base.gd<>uid://p8bx7wh62q6v::::res://scenes/pertanyaan 1.tscn<>uid://dfgkaeorwglf3::::res://scenes/skor akhir.tscn
+level_2.tscn::PackedScene::790183735667788436::1797487790::0::1::::<><><>0<>0<><>::uid://csyoon4fhefc6::::res://aset/latar/level 2.png<>uid://c05utsip46h1k::::res://aset/ui/kembali.png<>uid://m3dyy5mdi1nb::::res://aset/ui/lanjut.png<>uid://bf6x0tsnrcvnr::::res://aset/ui/hud.png<>uid://dlc3w7v0mw2t::::res://aset/ui/gerigi point.png<>uid://88ej3g345ppe::::res://aset/properti/gerigi.png<>uid://c86ymwrpu76gn::::res://scripts/level_base.gd<>uid://ca34f13pxxhps::::res://scenes/pertanyaan 2.tscn<>uid://dfgkaeorwglf3::::res://scenes/skor akhir.tscn
+level_3.tscn::PackedScene::4715490381349044865::1797487806::0::1::::<><><>0<>0<><>::uid://dknktsu5q0m84::::res://aset/latar/level 3.png<>uid://m3dyy5mdi1nb::::res://aset/ui/lanjut.png<>uid://c05utsip46h1k::::res://aset/ui/kembali.png<>uid://bf6x0tsnrcvnr::::res://aset/ui/hud.png<>uid://dlc3w7v0mw2t::::res://aset/ui/gerigi point.png<>uid://88ej3g345ppe::::res://aset/properti/gerigi.png<>uid://drty360ckxkej::::res://aset/properti/drum.png<>uid://c86ymwrpu76gn::::res://scripts/level_base.gd<>uid://cnw6nadjy4wnp::::res://scenes/pertanyaan3.tscn<>uid://dfgkaeorwglf3::::res://scenes/skor akhir.tscn
+main menu.tscn::PackedScene::7348708829408076497::1797402859::0::1::::<><><>0<>0<><>::uid://dq03ru3cjwwp6::::res://scripts/main_menu.gd<>uid://b8aqlif2s4ik6::::res://aset/latar/background tampilan utama.jpg.jpeg<>uid://nghfju5e4tfb::::res://aset/ui/mulai.png<>uid://cgmbppbuhcfpp::::res://aset/ui/judul.png<>uid://ftm6716u7k25::::res://aset/ui/pengaturan.png<>uid://xb01vwjwpu8i::::res://aset/ui/keluar.png<>uid://uhsy0olrtq56::::res://aset/ui/petunjuk.png<>uid://skfdda362nqb::::res://scenes/pengaturan.tscn
+menu level.tscn::PackedScene::5460643674910756238::1797358916::0::1::::<><><>0<>0<><>::uid://b8aqlif2s4ik6::::res://aset/latar/background tampilan utama.jpg.jpeg<>uid://ckjbwx2gmr7i0::::res://scripts/menu_level.gd<>uid://lq66c8a06o7y::::res://aset/ui/level.png
+menu panduan.tscn::PackedScene::8255527515310862069::1797358974::0::1::::<><><>0<>0<><>::uid://b8aqlif2s4ik6::::res://aset/latar/background tampilan utama.jpg.jpeg<>uid://dmdg7bdo767m1::::res://scripts/menu_panduan.gd<>uid://chnibeegd74t3::::res://aset/ui/back.png<>uid://ckyyuindxcwl7::::res://aset/ui/tentang game.png<>uid://k8ja6rd48g63::::res://aset/ui/panah.png
+panduan 2.tscn::PackedScene::417330972708344776::1797358974::0::1::::<><><>0<>0<><>::uid://b8aqlif2s4ik6::::res://aset/latar/background tampilan utama.jpg.jpeg<>uid://dmdg7bdo767m1::::res://scripts/menu_panduan.gd<>uid://ctokyduok5nva::::res://aset/ui/petunjuk2.png<>uid://chnibeegd74t3::::res://aset/ui/back.png
+pengaturan2.tscn::PackedScene::7534404677358876995::1797355977::0::1::::<><><>0<>0<><>::uid://r3yqg5r7gk2v::::res://aset/ui/suara 2.png
+pengaturan.tscn::PackedScene::1284352064255473181::1797361137::0::1::::<><><>0<>0<><>::uid://koe8kd7t0pvj::::res://aset/ui/suara.png<>res://scripts/pengaturan.gd<>uid://r3yqg5r7gk2v::::res://aset/ui/suara 2.png
+pertanyaan3.tscn::PackedScene::5732618092443032041::1797489400::0::1::::<><><>0<>0<><>::res://scripts/pertanyaan_popup.gd<>uid://bq0m2xgu6eg0y::::res://aset/ui/pertanyaan3.png
+pertanyaan 1.tscn::PackedScene::1121060625800494363::1797489399::0::1::::<><><>0<>0<><>::res://scripts/pertanyaan_popup.gd<>uid://c5afdc37gklmh::::res://aset/ui/pertanyaan 1.png
+pertanyaan 2.tscn::PackedScene::4832415075834434868::1797489400::0::1::::<><><>0<>0<><>::res://scripts/pertanyaan_popup.gd<>uid://xw5e30iu4dx6::::res://aset/ui/pertanyaan2.png
+skor akhir.tscn::PackedScene::7523199938244201122::1797489523::0::1::::<><><>0<>0<><>::res://scripts/skor_akhir.gd<>uid://wfqcgbs1utwg::::res://aset/ui/tabel skor.png<>uid://d1hvttwxy3nm8::::res://aset/ui/tabel skor2.png<>uid://dto5nrwoxdlwd::::res://aset/ui/tabel skor3.png<>uid://b8aqlif2s4ik6::::res://aset/latar/background tampilan utama.jpg.jpeg
+::res://scripts/::1797489522
+button_fx.gd::GDScript::7786321267890258581::1797359874::0::1::::ButtonFX<>RefCounted<><>0<>0<><>::
+game_progress.gd::GDScript::6732421956823934743::1797489376::0::1::::GameProgress<>RefCounted<><>0<>0<><>::
+level_base.gd::GDScript::7154548737655307829::1797489492::0::1::::<>Sprite2D<><>0<>0<><>::
+main_menu.gd::GDScript::8335624521258474997::1797361138::0::1::::<>Node2D<><>0<>0<><>::
+menu_level.gd::GDScript::5493410458047864689::1797361137::0::1::::<>Sprite2D<><>0<>0<><>::
+menu_panduan.gd::GDScript::8008142813197304490::1797359937::0::1::::<>Sprite2D<><>0<>0<><>::
+pengaturan.gd::GDScript::421072479487890738::1797361137::0::1::::<>Node2D<><>0<>0<><>::
+pertanyaan_popup.gd::GDScript::8320387741468345182::1797489377::0::1::::<>Node2D<><>0<>0<><>::
+skor_akhir.gd::GDScript::5018056201991292782::1797489522::0::1::::<>Node2D<><>0<>0<><>::
