@@ -1,10 +1,34 @@
 [gd_scene format=3 uid="uid://p8bx7wh62q6v"]
 
+[ext_resource type="Script" path="res://scripts/pertanyaan_popup.gd" id="1_script"]
 [ext_resource type="Texture2D" uid="uid://c5afdc37gklmh" path="res://aset/ui/pertanyaan 1.png" id="1_4po3s"]
 
 [node name="Node2D2" type="Node2D" unique_id=1503606779]
+script = ExtResource("1_script")
+correct_option = 0
 
 [node name="Pertanyaan1" type="Sprite2D" parent="." unique_id=591821640]
 position = Vector2(621.55554, 349.25)
 scale = Vector2(0.75069445, 0.75069445)
 texture = ExtResource("1_4po3s")
+
+[node name="OptionA" type="Button" parent="Pertanyaan1"]
+offset_left = -617.0
+offset_top = 146.0
+offset_right = -284.0
+offset_bottom = 298.0
+flat = true
+
+[node name="OptionB" type="Button" parent="Pertanyaan1"]
+offset_left = -203.0
+offset_top = 146.0
+offset_right = 202.0
+offset_bottom = 298.0
+flat = true
+
+[node name="OptionC" type="Button" parent="Pertanyaan1"]
+offset_left = 284.0
+offset_top = 146.0
+offset_right = 617.0
+offset_bottom = 298.0
+flat = true

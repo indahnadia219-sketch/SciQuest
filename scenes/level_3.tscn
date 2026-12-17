@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://drty360ckxkej" path="res://aset/properti/drum.png" id="7_ghrvs"]
 [ext_resource type="Script" uid="uid://c86ymwrpu76gn" path="res://scripts/level_base.gd" id="8_script"]
 [ext_resource type="PackedScene" uid="uid://cnw6nadjy4wnp" path="res://scenes/pertanyaan3.tscn" id="9_ha73p"]
+[ext_resource type="PackedScene" uid="uid://dfgkaeorwglf3" path="res://scenes/skor akhir.tscn" id="10_vcx5n"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xbcdb"]
 atlas = ExtResource("2_7ds5r")
@@ -41,7 +42,7 @@ position = Vector2(541.3534, -287.99994)
 scale = Vector2(0.08140479, 0.081404775)
 texture = SubResource("AtlasTexture_xbcdb")
 
-[node name="PauseButton" type="Button" parent="Lanjut"]
+[node name="PauseButton" type="Button" parent="Lanjut" unique_id=671236633]
 offset_left = -360.0
 offset_top = -350.0
 offset_right = 360.0
@@ -86,5 +87,8 @@ texture = ExtResource("7_ghrvs")
 visible = false
 position = Vector2(-4.931574, 9.863037)
 
-[connection signal="pressed" from="Kembali/HomeButton" to="." method="_on_home_button_pressed"]
+[node name="Node2D" parent="." unique_id=1821114165 instance=ExtResource("10_vcx5n")]
+position = Vector2(-653.91785, -346.1918)
+
 [connection signal="pressed" from="Lanjut/PauseButton" to="." method="_on_pause_button_pressed"]
+[connection signal="pressed" from="Kembali/HomeButton" to="." method="_on_home_button_pressed"]

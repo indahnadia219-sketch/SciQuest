@@ -1,14 +1,67 @@
 [gd_scene format=3 uid="uid://dfgkaeorwglf3"]
 
+[ext_resource type="Script" path="res://scripts/skor_akhir.gd" id="0_script"]
 [ext_resource type="Texture2D" uid="uid://wfqcgbs1utwg" path="res://aset/ui/tabel skor.png" id="1_7ufr0"]
+[ext_resource type="Texture2D" uid="uid://d1hvttwxy3nm8" path="res://aset/ui/tabel skor2.png" id="2_jani0"]
+[ext_resource type="Texture2D" uid="uid://dto5nrwoxdlwd" path="res://aset/ui/tabel skor3.png" id="3_ocdcx"]
+[ext_resource type="Texture2D" uid="uid://b8aqlif2s4ik6" path="res://aset/latar/background tampilan utama.jpg.jpeg" id="4_bg"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mt6ql"]
 atlas = ExtResource("1_7ufr0")
 region = Rect2(246.33447, 25.61087, 849.1516, 662.1361)
 
 [node name="Node2D" type="Node2D" unique_id=1821114165]
+script = ExtResource("0_script")
+
+[node name="Background" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(640, 360)
+scale = Vector2(0.95, 0.95)
+texture = ExtResource("4_bg")
+
+[node name="Dim" type="ColorRect" parent="."]
+z_index = -1
+offset_right = 1280.0
+offset_bottom = 720.0
+color = Color(0.06, 0.04, 0.16, 0.56)
 
 [node name="TabelSkor" type="Sprite2D" parent="." unique_id=1222168205]
 position = Vector2(641, 359)
 scale = Vector2(0.8359788, 0.83597887)
 texture = SubResource("AtlasTexture_mt6ql")
+
+[node name="TabelSkor2" type="Sprite2D" parent="." unique_id=1516559563]
+position = Vector2(642.7778, 375.50003)
+scale = Vector2(0.829365, 0.82936513)
+texture = ExtResource("2_jani0")
+
+[node name="TabelSkor3" type="Sprite2D" parent="." unique_id=1982947935]
+position = Vector2(644.44434, 374.25003)
+scale = Vector2(0.83664024, 0.83664024)
+texture = ExtResource("3_ocdcx")
+
+[node name="ButtonBar" type="HBoxContainer" parent="."]
+offset_left = 340.0
+offset_top = 636.0
+offset_right = 940.0
+offset_bottom = 688.0
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="RetryBtn" type="Button" parent="ButtonBar"]
+custom_minimum_size = Vector2(170, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "ULANGI LEVEL"
+
+[node name="NextBtn" type="Button" parent="ButtonBar"]
+custom_minimum_size = Vector2(170, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "LANJUT LEVEL"
+
+[node name="MenuBtn" type="Button" parent="ButtonBar"]
+custom_minimum_size = Vector2(170, 48)
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "MENU LEVEL"
