@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://cibu8nheb4law"]
+
+[ext_resource type="Texture2D" uid="uid://cflwoejh8i3kh" path="res://t1.png" id="1_8q63t"]
+[ext_resource type="Texture2D" uid="uid://clewdcglltjwh" path="res://t2.png" id="2_a2hps"]
+[ext_resource type="Texture2D" uid="uid://bdhco5eucehq1" path="res://t3.png" id="3_11n13"]
+[ext_resource type="Texture2D" uid="uid://dm35dc2sae4vg" path="res://t4.png" id="4_rb4ia"]
+[ext_resource type="Texture2D" uid="uid://dg1u068bb7fcw" path="res://t5.png" id="5_nsjwf"]
+[ext_resource type="Texture2D" uid="uid://cae6btlfds8si" path="res://t6.png" id="6_x8e7t"]
+[ext_resource type="Texture2D" uid="uid://bgprm7v4r88ra" path="res://t7.png" id="7_rw8q3"]
+[ext_resource type="Texture2D" uid="uid://d3nhli36i0yid" path="res://t8.png" id="8_hher4"]
+[ext_resource type="Texture2D" uid="uid://73l6pytilblk" path="res://t9.png" id="9_hninl"]
+[ext_resource type="Texture2D" uid="uid://cxnhvc4p34tlq" path="res://t10.png" id="10_x4r05"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_mc8mm"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_8q63t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_a2hps")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_11n13")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_rb4ia")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_nsjwf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_x8e7t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_rw8q3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_hher4")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_hninl")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_x4r05")
+}],
+"loop": 1,
+"name": &"idli",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1897927086]
+
+[node name="Monster Tumbuhan" type="CharacterBody2D" parent="." unique_id=319751036]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Monster Tumbuhan" unique_id=1163190644]
+position = Vector2(568, 287)
+rotation = 0.0049974024
+sprite_frames = SubResource("SpriteFrames_mc8mm")
+animation = &"idli"
+autoplay = "idli"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Monster Tumbuhan" unique_id=1248901832]
