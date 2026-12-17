@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/kalku.gd" id="1_script"]
+[ext_resource type="SpriteFrames" path="res://resources/kalku_sprite_frames.tres" id="2_frames"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_kalku"]
+radius = 22.0
+height = 96.0
+
+[node name="Kalku" type="CharacterBody2D"]
+script = ExtResource("1_script")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -64)
+sprite_frames = ExtResource("2_frames")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -48)
+shape = SubResource("CapsuleShape2D_kalku")
+
+[node name="Muzzle" type="Marker2D" parent="."]
+position = Vector2(46, -54)
