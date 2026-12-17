@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://h3nuyk2auibv"]
+
+[ext_resource type="Texture2D" uid="uid://htvmuytldrfs" path="res://assets/s1.png" id="1_b26j0"]
+[ext_resource type="Script" uid="uid://dbl24e7mmcfdt" path="res://monster_slime.gd" id="1_n7ghd"]
+[ext_resource type="Texture2D" uid="uid://rtctcvstajyf" path="res://assets/s2.png" id="2_n7ghd"]
+[ext_resource type="Texture2D" uid="uid://bv0wqmrmg000o" path="res://assets/s3.png" id="3_nvl01"]
+[ext_resource type="Texture2D" uid="uid://c16yoqpimtjhq" path="res://assets/s8.png" id="8_u1c27"]
+[ext_resource type="Texture2D" uid="uid://db0hqn1510frh" path="res://assets/s9.png" id="9_op7ga"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sh265"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_b26j0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_n7ghd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_nvl01")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_u1c27")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_op7ga")
+}],
+"loop": 1,
+"name": &"idli",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4flbx"]
+size = Vector2(161, 175)
+
+[node name="Node2D" type="Node2D" unique_id=369639663]
+
+[node name="monster slime" type="CharacterBody2D" parent="." unique_id=1384513172]
+position = Vector2(576, 324)
+script = ExtResource("1_n7ghd")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="monster slime" unique_id=579605372]
+sprite_frames = SubResource("SpriteFrames_sh265")
+animation = &"idli"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="monster slime" unique_id=1386809798]
+shape = SubResource("RectangleShape2D_4flbx")
