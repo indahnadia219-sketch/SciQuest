@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dpvblj3c8lrtd"]
+
+[ext_resource type="Texture2D" uid="uid://b8aqlif2s4ik6" path="res://aset/latar/background tampilan utama.jpg.jpeg" id="1_cbd6v"]
+[ext_resource type="Script" uid="uid://dmdg7bdo767m1" path="res://scripts/menu_panduan.gd" id="2_3vci8"]
+[ext_resource type="Texture2D" uid="uid://chnibeegd74t3" path="res://aset/ui/back.png" id="4_71g1p"]
+[ext_resource type="Texture2D" uid="uid://ckyyuindxcwl7" path="res://aset/ui/tentang game.png" id="4_cbd6v"]
+[ext_resource type="Texture2D" uid="uid://k8ja6rd48g63" path="res://aset/ui/panah.png" id="5_3vci8"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wlyx4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0uapa"]
+atlas = SubResource("CompressedTexture2D_wlyx4")
+region = Rect2(211.897, 131.69974, 587.3436, 495.16922)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pn0xb"]
+atlas = ExtResource("4_71g1p")
+region = Rect2(267.63034, 178.85873, 493.02567, 456.58463)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nu7c8"]
+atlas = ExtResource("4_cbd6v")
+region = Rect2(174.98853, 0, 924.96875, 720)
+
+[node name="BackgroundTampilanUtama_jpg" type="Sprite2D" unique_id=1394023643]
+position = Vector2(646.253, 361.62497)
+scale = Vector2(0.95503837, 0.9550382)
+texture = ExtResource("1_cbd6v")
+script = ExtResource("2_3vci8")
+
+[node name="TandaPanah" type="Sprite2D" parent="." unique_id=354567314]
+position = Vector2(-5503.142, -3092.4312)
+scale = Vector2(0.13511026, 0.13511026)
+texture = SubResource("AtlasTexture_0uapa")
+
+[node name="Back" type="Sprite2D" parent="." unique_id=703038905]
+position = Vector2(-583.79297, -301.76172)
+scale = Vector2(0.16403043, 0.16403045)
+texture = SubResource("AtlasTexture_pn0xb")
+
+[node name="BackButton" type="Button" parent="Back" unique_id=189952069]
+offset_left = -225.0
+offset_top = -210.0
+offset_right = 225.0
+offset_bottom = 210.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="TentangGame" type="Sprite2D" parent="." unique_id=858231827]
+position = Vector2(22.770882, 4.581009)
+scale = Vector2(0.8766575, 0.8766574)
+texture = SubResource("AtlasTexture_nu7c8")
+
+[node name="Panah" type="Sprite2D" parent="." unique_id=858986331]
+position = Vector2(592.3838, -302.2119)
+scale = Vector2(0.105392195, 0.105392195)
+texture = ExtResource("5_3vci8")
+
+[node name="PanahButton" type="Button" parent="Panah" unique_id=1944289186]
+offset_left = -394.61035
+offset_top = -324.87012
+offset_right = 275.38965
+offset_bottom = 285.12988
+mouse_default_cursor_shape = 2
+flat = true
+
+[connection signal="pressed" from="Back/BackButton" to="." method="_on_back_button_pressed"]
+[connection signal="pressed" from="Panah/PanahButton" to="." method="_on_panah_button_pressed"]

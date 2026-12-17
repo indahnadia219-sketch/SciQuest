@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://dflysrfbiyxrf"]
+
+[ext_resource type="Texture2D" uid="uid://r3yqg5r7gk2v" path="res://aset/ui/suara 2.png" id="1_idy63"]
+
+[node name="Node2D" type="Node2D" unique_id=1794323255]
+
+[node name="Suara2" type="Sprite2D" parent="." unique_id=1818598678]
+position = Vector2(650, 374.75)
+scale = Vector2(0.54456013, 0.54456013)
+texture = ExtResource("1_idy63")

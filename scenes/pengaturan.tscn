@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://skfdda362nqb"]
+
+[ext_resource type="Texture2D" uid="uid://koe8kd7t0pvj" path="res://aset/ui/suara.png" id="1_n2ida"]
+[ext_resource type="Script" path="res://scripts/pengaturan.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://r3yqg5r7gk2v" path="res://aset/ui/suara 2.png" id="3_ssd1r"]
+
+[node name="Node2D2" type="Node2D" unique_id=2035384366]
+script = ExtResource("1_script")
+
+[node name="Suara" type="Sprite2D" parent="." unique_id=291375972]
+position = Vector2(656.1111, 360.99997)
+scale = Vector2(0.5694444, 0.56944436)
+texture = ExtResource("1_n2ida")
+
+[node name="HidupButton" type="Button" parent="Suara" unique_id=1646497981]
+offset_left = 70.0
+offset_top = 60.0
+offset_right = 263.0
+offset_bottom = 141.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="MatiButton" type="Button" parent="Suara" unique_id=411122667]
+offset_left = 281.0
+offset_top = 60.0
+offset_right = 435.0
+offset_bottom = 141.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="CloseButton" type="Button" parent="Suara" unique_id=315373756]
+offset_left = 440.0
+offset_top = -205.0
+offset_right = 494.0
+offset_bottom = -153.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Suara2" type="Sprite2D" parent="." unique_id=310968917]
+visible = false
+position = Vector2(656.3334, 359.75)
+scale = Vector2(0.54224527, 0.54224527)
+texture = ExtResource("3_ssd1r")
+
+[node name="HidupButton" type="Button" parent="Suara2"]
+offset_left = 72.0
+offset_top = 65.0
+offset_right = 228.0
+offset_bottom = 145.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="MatiButton" type="Button" parent="Suara2"]
+offset_left = 251.0
+offset_top = 65.0
+offset_right = 449.0
+offset_bottom = 145.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="CloseButton" type="Button" parent="Suara2"]
+offset_left = 464.0
+offset_top = -214.0
+offset_right = 514.0
+offset_bottom = -168.0
+mouse_default_cursor_shape = 2
+flat = true

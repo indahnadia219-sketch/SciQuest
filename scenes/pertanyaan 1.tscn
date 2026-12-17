@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://p8bx7wh62q6v"]
+
+[ext_resource type="Texture2D" uid="uid://c5afdc37gklmh" path="res://aset/ui/pertanyaan 1.png" id="1_4po3s"]
+
+[node name="Node2D2" type="Node2D" unique_id=1503606779]
+
+[node name="Pertanyaan1" type="Sprite2D" parent="." unique_id=591821640]
+position = Vector2(621.55554, 349.25)
+scale = Vector2(0.75069445, 0.75069445)
+texture = ExtResource("1_4po3s")

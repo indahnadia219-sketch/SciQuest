@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dfgkaeorwglf3"]
+
+[ext_resource type="Texture2D" uid="uid://wfqcgbs1utwg" path="res://aset/ui/tabel skor.png" id="1_7ufr0"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mt6ql"]
+atlas = ExtResource("1_7ufr0")
+region = Rect2(246.33447, 25.61087, 849.1516, 662.1361)
+
+[node name="Node2D" type="Node2D" unique_id=1821114165]
+
+[node name="TabelSkor" type="Sprite2D" parent="." unique_id=1222168205]
+position = Vector2(641, 359)
+scale = Vector2(0.8359788, 0.83597887)
+texture = SubResource("AtlasTexture_mt6ql")

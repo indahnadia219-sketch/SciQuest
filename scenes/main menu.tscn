@@ -1,0 +1,173 @@
+[gd_scene format=3 uid="uid://dcx1fp3sd7a4h"]
+
+[ext_resource type="Script" uid="uid://dq03ru3cjwwp6" path="res://scripts/main_menu.gd" id="1_ljdde"]
+[ext_resource type="Texture2D" uid="uid://b8aqlif2s4ik6" path="res://aset/latar/background tampilan utama.jpg.jpeg" id="2_oy07q"]
+[ext_resource type="Texture2D" uid="uid://nghfju5e4tfb" path="res://aset/ui/mulai.png" id="3_c1qw6"]
+[ext_resource type="Texture2D" uid="uid://cgmbppbuhcfpp" path="res://aset/ui/judul.png" id="4_fak3k"]
+[ext_resource type="Texture2D" uid="uid://ftm6716u7k25" path="res://aset/ui/pengaturan.png" id="5_4w47j"]
+[ext_resource type="Texture2D" uid="uid://xb01vwjwpu8i" path="res://aset/ui/keluar.png" id="6_gb4fi"]
+[ext_resource type="Texture2D" uid="uid://uhsy0olrtq56" path="res://aset/ui/petunjuk.png" id="7_ioeen"]
+[ext_resource type="PackedScene" uid="uid://skfdda362nqb" path="res://scenes/pengaturan.tscn" id="8_oy07q"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nu7c8"]
+atlas = ExtResource("3_c1qw6")
+region = Rect2(96.14316, 251.74078, 810.27686, 295.81537)
+
+[sub_resource type="Animation" id="Animation_jybf4"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.3325302, 0.3325302)]
+}
+
+[sub_resource type="Animation" id="Animation_ixj22"]
+resource_name = "bergerak"
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.3325302, 0.3325302), Vector2(0.3, 0.3)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_3ug8y"]
+_data = {
+&"RESET": SubResource("Animation_jybf4"),
+&"bergerak": SubResource("Animation_ixj22")
+}
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rf52d"]
+atlas = ExtResource("4_fak3k")
+region = Rect2(162.91284, 229.68716, 705.24097, 237.93845)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_krhxg"]
+atlas = ExtResource("5_4w47j")
+region = Rect2(126.15341, 219.58694, 842.4308, 325.82565)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_typsd"]
+atlas = ExtResource("6_gb4fi")
+region = Rect2(100.43033, 241.02283, 823.13855, 312.9641)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rvay"]
+atlas = ExtResource("7_ioeen")
+region = Rect2(70.420074, 226.0177, 885.3026, 276.52307)
+
+[sub_resource type="Shader" id="Shader_blur"]
+code = "shader_type canvas_item;
+uniform sampler2D screen_texture : hint_screen_texture, repeat_disable, filter_linear_mipmap;
+uniform float blur_lod : hint_range(0.0, 5.0) = 2.6;
+uniform vec4 tint_color : source_color = vec4(0.07, 0.04, 0.16, 0.42);
+
+void fragment() {
+	vec2 ps = SCREEN_PIXEL_SIZE * 1.5;
+	vec4 col = textureLod(screen_texture, SCREEN_UV, blur_lod) * 0.40;
+	col += textureLod(screen_texture, SCREEN_UV + vec2(-ps.x, -ps.y), blur_lod) * 0.15;
+	col += textureLod(screen_texture, SCREEN_UV + vec2(ps.x, -ps.y), blur_lod) * 0.15;
+	col += textureLod(screen_texture, SCREEN_UV + vec2(-ps.x, ps.y), blur_lod) * 0.15;
+	col += textureLod(screen_texture, SCREEN_UV + vec2(ps.x, ps.y), blur_lod) * 0.15;
+	COLOR = mix(col, vec4(tint_color.rgb, 1.0), tint_color.a);
+}"
+
+[sub_resource type="ShaderMaterial" id="ShaderMat_blur"]
+shader = SubResource("Shader_blur")
+shader_parameter/blur_lod = 2.6
+shader_parameter/tint_color = Color(0.07, 0.04, 0.16, 0.42)
+
+[node name="Node2D" type="Node2D" unique_id=1923178229]
+script = ExtResource("1_ljdde")
+
+[node name="BackgroundTampilanUtama_jpg" type="Sprite2D" parent="." unique_id=1779131241]
+position = Vector2(646.39716, 362.49997)
+scale = Vector2(0.9553572, 0.95535713)
+texture = ExtResource("2_oy07q")
+
+[node name="Mulai" type="Sprite2D" parent="." unique_id=1759212193]
+position = Vector2(657.00006, 383)
+scale = Vector2(0.3325302, 0.3325302)
+texture = SubResource("AtlasTexture_nu7c8")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Mulai" unique_id=502273081]
+libraries/ = SubResource("AnimationLibrary_3ug8y")
+
+[node name="MulaiButton" type="Button" parent="Mulai" unique_id=1458420369]
+offset_left = -375.0
+offset_top = -112.0
+offset_right = 370.0
+offset_bottom = 104.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Judul" type="Sprite2D" parent="." unique_id=1036781417]
+position = Vector2(669, 226.00002)
+scale = Vector2(0.8147172, 0.75591755)
+texture = SubResource("AtlasTexture_rf52d")
+
+[node name="Pengaturan" type="Sprite2D" parent="." unique_id=1134688003]
+position = Vector2(495.99997, 516)
+scale = Vector2(0.31246698, 0.2892497)
+texture = SubResource("AtlasTexture_krhxg")
+
+[node name="PengaturanButton" type="Button" parent="Pengaturan" unique_id=270469085]
+offset_left = -395.0
+offset_top = -140.0
+offset_right = 395.0
+offset_bottom = 140.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Keluar" type="Sprite2D" parent="." unique_id=175863928]
+position = Vector2(846.00006, 520.00006)
+scale = Vector2(0.33010498, 0.3094033)
+texture = SubResource("AtlasTexture_typsd")
+
+[node name="KeluarButton" type="Button" parent="Keluar" unique_id=1254818521]
+offset_left = -385.0
+offset_top = -125.0
+offset_right = 385.0
+offset_bottom = 125.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Petunjuk" type="Sprite2D" parent="." unique_id=1910312495]
+position = Vector2(1152, 50)
+scale = Vector2(0.18478264, 0.18478264)
+texture = SubResource("AtlasTexture_6rvay")
+
+[node name="PetunjukButton" type="Button" parent="Petunjuk" unique_id=101086224]
+offset_left = -435.0
+offset_top = -135.0
+offset_right = 435.0
+offset_bottom = 135.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="BlurOverlay" type="ColorRect" parent="." unique_id=844731651]
+visible = false
+z_index = 5
+material = SubResource("ShaderMat_blur")
+offset_right = 1280.0
+offset_bottom = 720.0
+
+[node name="Node2D" parent="." unique_id=2035384366 instance=ExtResource("8_oy07q")]
+visible = false
+z_index = 10
+position = Vector2(-8, 15)
+
+[connection signal="pressed" from="Mulai/MulaiButton" to="." method="_on_mulai_button_pressed"]
+[connection signal="pressed" from="Pengaturan/PengaturanButton" to="." method="_on_pengaturan_button_pressed"]
+[connection signal="pressed" from="Keluar/KeluarButton" to="." method="_on_keluar_button_pressed"]
+[connection signal="pressed" from="Petunjuk/PetunjukButton" to="." method="_on_petunjuk_button_pressed"]

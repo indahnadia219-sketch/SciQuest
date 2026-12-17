@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://f7fm6plbnsom"]
+
+[ext_resource type="Texture2D" uid="uid://b8aqlif2s4ik6" path="res://aset/latar/background tampilan utama.jpg.jpeg" id="1_g2pab"]
+[ext_resource type="Script" uid="uid://dmdg7bdo767m1" path="res://scripts/menu_panduan.gd" id="2_y47um"]
+[ext_resource type="Texture2D" uid="uid://ctokyduok5nva" path="res://aset/ui/petunjuk2.png" id="3_vwmrf"]
+[ext_resource type="Texture2D" uid="uid://chnibeegd74t3" path="res://aset/ui/back.png" id="4_xodiy"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_srqbt"]
+atlas = ExtResource("3_vwmrf")
+region = Rect2(211.28159, 40.60488, 844.57434, 638.7898)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_wlyx4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0uapa"]
+atlas = SubResource("CompressedTexture2D_wlyx4")
+region = Rect2(211.897, 131.69974, 587.3436, 495.16922)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pn0xb"]
+atlas = ExtResource("4_xodiy")
+region = Rect2(267.63034, 178.85873, 493.02567, 456.58463)
+
+[node name="BackgroundTampilanUtama_jpg" type="Sprite2D" unique_id=1394023643]
+position = Vector2(646.253, 361.62497)
+scale = Vector2(0.95503837, 0.9550382)
+texture = ExtResource("1_g2pab")
+script = ExtResource("2_y47um")
+back_scene_path = "res://scenes/menu panduan.tscn"
+
+[node name="Petunjuk2" type="Sprite2D" parent="." unique_id=375000521]
+position = Vector2(8.124281, 4.6424866)
+scale = Vector2(0.9456933, 0.9456934)
+texture = SubResource("AtlasTexture_srqbt")
+
+[node name="TandaPanah" type="Sprite2D" parent="." unique_id=354567314]
+position = Vector2(-5503.142, -3092.4312)
+scale = Vector2(0.13511026, 0.13511026)
+texture = SubResource("AtlasTexture_0uapa")
+
+[node name="Back" type="Sprite2D" parent="." unique_id=703038905]
+position = Vector2(-583.79297, -301.76172)
+scale = Vector2(0.16403043, 0.16403045)
+texture = SubResource("AtlasTexture_pn0xb")
+
+[node name="BackButton" type="Button" parent="Back" unique_id=189952069]
+offset_left = -225.0
+offset_top = -210.0
+offset_right = 225.0
+offset_bottom = 210.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[connection signal="pressed" from="Back/BackButton" to="." method="_on_back_button_pressed"]

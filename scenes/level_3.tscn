@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://b8gho45725b74"]
+
+[ext_resource type="Texture2D" uid="uid://dknktsu5q0m84" path="res://aset/latar/level 3.png" id="1_fmu3g"]
+[ext_resource type="Texture2D" uid="uid://m3dyy5mdi1nb" path="res://aset/ui/lanjut.png" id="2_7ds5r"]
+[ext_resource type="Texture2D" uid="uid://c05utsip46h1k" path="res://aset/ui/kembali.png" id="3_liaj6"]
+[ext_resource type="Texture2D" uid="uid://bf6x0tsnrcvnr" path="res://aset/ui/hud.png" id="4_b60u5"]
+[ext_resource type="Texture2D" uid="uid://dlc3w7v0mw2t" path="res://aset/ui/gerigi point.png" id="5_kmy7e"]
+[ext_resource type="Texture2D" uid="uid://88ej3g345ppe" path="res://aset/properti/gerigi.png" id="6_833wy"]
+[ext_resource type="Texture2D" uid="uid://drty360ckxkej" path="res://aset/properti/drum.png" id="7_ghrvs"]
+[ext_resource type="Script" uid="uid://c86ymwrpu76gn" path="res://scripts/level_base.gd" id="8_script"]
+[ext_resource type="PackedScene" uid="uid://cnw6nadjy4wnp" path="res://scenes/pertanyaan3.tscn" id="9_ha73p"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xbcdb"]
+atlas = ExtResource("2_7ds5r")
+region = Rect2(113.2919, 0, 793.1282, 765)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yl73a"]
+atlas = ExtResource("3_liaj6")
+region = Rect2(203.32266, 108.12026, 617.3539, 580.91284)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s77qv"]
+atlas = ExtResource("4_b60u5")
+region = Rect2(143.30215, 185.28949, 786.6975, 287.24103)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5hnhx"]
+atlas = ExtResource("5_kmy7e")
+region = Rect2(83.281586, 185.28949, 859.57947, 390.13336)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_78pok"]
+atlas = ExtResource("6_833wy")
+region = Rect2(97.53406, 0, 798.6068, 765)
+
+[node name="Level3" type="Sprite2D" unique_id=98381807]
+position = Vector2(638.00006, 356.99997)
+scale = Vector2(1.013889, 1.0138888)
+texture = ExtResource("1_fmu3g")
+script = ExtResource("8_script")
+
+[node name="Lanjut" type="Sprite2D" parent="." unique_id=290413433]
+position = Vector2(541.3534, -287.99994)
+scale = Vector2(0.08140479, 0.081404775)
+texture = SubResource("AtlasTexture_xbcdb")
+
+[node name="PauseButton" type="Button" parent="Lanjut"]
+offset_left = -360.0
+offset_top = -350.0
+offset_right = 360.0
+offset_bottom = 350.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Kembali" type="Sprite2D" parent="." unique_id=465731691]
+position = Vector2(452.5714, -289.0827)
+scale = Vector2(0.10286716, 0.10286716)
+texture = SubResource("AtlasTexture_yl73a")
+
+[node name="HomeButton" type="Button" parent="Kembali" unique_id=1978655007]
+offset_left = -290.0
+offset_top = -275.0
+offset_right = 290.0
+offset_bottom = 275.0
+mouse_default_cursor_shape = 2
+flat = true
+
+[node name="Hud" type="Sprite2D" parent="." unique_id=56554476]
+position = Vector2(-452.57153, -296.66187)
+scale = Vector2(0.25101516, 0.25101516)
+texture = SubResource("AtlasTexture_s77qv")
+
+[node name="GerigiPoint" type="Sprite2D" parent="." unique_id=669132982]
+position = Vector2(-271.64258, -293.06763)
+scale = Vector2(0.15723693, 0.1572369)
+texture = SubResource("AtlasTexture_5hnhx")
+
+[node name="Gerigi" type="Sprite2D" parent="." unique_id=1991334100]
+position = Vector2(-35.506836, 171.61646)
+scale = Vector2(0.12636001, 0.12636001)
+texture = SubResource("AtlasTexture_78pok")
+
+[node name="Drum" type="Sprite2D" parent="." unique_id=5148600]
+position = Vector2(-29.589111, 292.93152)
+scale = Vector2(0.14363413, 0.14363413)
+texture = ExtResource("7_ghrvs")
+
+[node name="Pertanyaan3" parent="." unique_id=1655515868 instance=ExtResource("9_ha73p")]
+visible = false
+position = Vector2(-4.931574, 9.863037)
+
+[connection signal="pressed" from="Kembali/HomeButton" to="." method="_on_home_button_pressed"]
+[connection signal="pressed" from="Lanjut/PauseButton" to="." method="_on_pause_button_pressed"]
